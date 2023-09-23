@@ -1,0 +1,1 @@
+This page will link helpful pages describing some of the libraries more important functions for my project. These are written to help me along the way, and are of my own work, not of the libraries creator.

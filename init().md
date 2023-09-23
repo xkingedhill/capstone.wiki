@@ -1,0 +1,1 @@
+This function returns a bool. It initializes the connection between the adapter and the vehicle, and changes the m_state accordingly. 
